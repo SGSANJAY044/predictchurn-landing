@@ -240,6 +240,8 @@ td { color: var(--muted); }
 .price { display: flex; align-items: baseline; gap: 6px; }
 .price strong { font: 400 84px/1 var(--serif); }
 .price span { color: var(--muted); }
+.price .regular { margin-left: 6px; color: var(--muted); font-size: 20px; text-decoration-thickness: 1.5px; }
+.price-card .trial { display: inline-block; margin: 14px 0 0; padding: 5px 11px; border-radius: 999px; background: rgba(217, 66, 31, .1); color: var(--signal); font-size: 13.5px; font-weight: 600; }
 .price-card ul { display: grid; gap: 9px; margin: 22px 0 26px; padding: 0; list-style: none; font-size: 15.5px; }
 .price-card li { position: relative; padding-left: 22px; }
 .price-card li::before { content: ""; position: absolute; left: 2px; top: calc(.8em - 4px); width: 8px; height: 8px; border-radius: 50%; background: var(--signal); }
